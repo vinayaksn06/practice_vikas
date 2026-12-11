@@ -1,1 +1,1 @@
-int n,i;
+int n,m ;
